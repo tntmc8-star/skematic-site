@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "ghosts",
+    "title": "Ghosts",
+    "artist": "SKEMATIC",
+    "year": 2026,
+    "type": "album",
+    "kind": "Album",
+    "cover": "/media/covers/ghosts.jpg",
+    "description": "Il nuovo progetto di SKEMATIC.",
+    "tracks": [
+      { "title": "Intro", "src": "/media/audio/01-intro.wav", "duration": "1:42" },
+      { "title": "A Way Out", "src": "/media/audio/02-a-way-out.wav", "duration": "3:18" },
+      { "title": "On Fire", "src": "/media/audio/03-on-fire.wav", "duration": "3:05" },
+      { "title": "No Face", "src": "/media/audio/04-no-face.wav", "duration": "2:54" },
+      { "title": "Diamond", "src": "/media/audio/05-diamond.wav", "duration": "3:31" },
+      { "title": "Cheese", "src": "/media/audio/06-cheese.wav", "duration": "3:02" },
+      { "title": "Vvs", "src": "/media/audio/07-vvs.wav", "duration": "2:47" },
+      { "title": "Gee Gee", "src": "/media/audio/08-gee-gee.wav", "duration": "2:58" },
+      { "title": "Walk Man", "src": "/media/audio/09-walk-man.wav", "duration": "3:12" },
+      { "title": "Reflection", "src": "/media/audio/10-reflection.wav", "duration": "3:24" },
+      { "title": "Birds", "src": "/media/audio/11-birds.wav", "duration": "3:09" },
+      { "title": "Bonus", "src": "/media/audio/12-bonus.wav", "duration": "2:40" }
+    ]
+  },
+  {
+    "slug": "im-on-my-way",
+    "title": "Im On My Way",
+    "artist": "SKEMATIC",
+    "year": 2026,
+    "type": "single",
+    "kind": "Singolo",
+    "cover": "/media/covers/im-on-my-way.jpg",
+    "description": "Brano inedito di SKEMATIC.",
+    "tracks": [
+      { "title": "Im On My Way", "src": "/media/audio/im-on-my-way.wav", "duration": "3:20" }
+    ]
+  },
+  {
+    "slug": "mirrorless",
+    "title": "Mirrorless",
+    "artist": "SKEMATIC",
+    "year": 2026,
+    "type": "single",
+    "kind": "Singolo",
+    "cover": "/media/covers/mirrorless.jpg",
+    "description": "Brano inedito di SKEMATIC.",
+    "tracks": [
+      { "title": "Mirrorless", "src": "/media/audio/mirrorless.wav", "duration": "3:05" }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+import Link from "next/link";
+import { usePlayer } from "../lib/PlayerContext";
+
+export default function ReleaseCard({ release }) {
+  const { playQueue } = usePlayer();
+
+  return (
+    <div className="card">
+      <Link href={`/album/${release.slug}`}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={release.cover} alt={release.title} />
+      </Link>
+      <div className="title">{release.title}</div>
+      <div className="meta">
+        {release.kind} — {release.year}
+      </div>
+      <div style={{ marginTop: 12 }}>
+        <button
+          className="btn btn-accent"
+          onClick={() =>
+            playQueue(
+              release.tracks.map((t) => ({
+                ...t,
+                cover: release.cover,
+                artist: release.artist,
+                releaseTitle: release.title
+              })),
+              0
+            )
+          }
+        >
+          Ascolta
+        </button>
+      </div>
+    </div>
+  );
+}

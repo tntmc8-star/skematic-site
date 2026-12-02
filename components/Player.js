@@ -1,0 +1,47 @@
+import { usePlayer, formatTime } from "../lib/PlayerContext";
+
+export default function Player() {
+  const { current, playing, time, duration, toggle, next, prev, seek } = usePlayer();
+
+  return (
+    <div className="player">
+      <div className="player-inner">
+        <div className="player-now">
+          {current ? (
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={current.cover} alt={current.releaseTitle} />
+              <div>
+                <div className="t">{current.title}</div>
+                <div className="a">{current.artist} — {current.releaseTitle}</div>
+              </div>
+            </>
+          ) : (
+            <div className="a">Scegli un brano per iniziare l&apos;ascolto</div>
+          )}
+        </div>
+
+        <div className="player-controls">
+          <button onClick={prev} aria-label="Brano precedente">⏮</button>
+          <button className="play" onClick={toggle} aria-label="Play o pausa">
+            {playing ? "❚❚" : "▶"}
+          </button>
+          <button onClick={next} aria-label="Brano successivo">⏭</button>
+        </div>
+
+        <div className="progress">
+          <span className="time">{formatTime(time)}</span>
+          <input
+            type="range"
+            min="0"
+            max={duration || 0}
+            value={time}
+            onChange={(e) => seek(Number(e.target.value))}
+            aria-label="Avanzamento brano"
+          />
+          <span className="time">{formatTime(duration)}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
