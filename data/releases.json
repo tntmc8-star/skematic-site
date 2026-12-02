@@ -9,44 +9,18 @@
     "cover": "/media/covers/ghosts.jpg",
     "description": "Il nuovo progetto di SKEMATIC.",
     "tracks": [
-      { "title": "Intro", "src": "/media/audio/01-intro.wav", "duration": "0:45" },
-      { "title": "A Way Out", "src": "/media/audio/02-a-way-out.wav", "duration": "2:18" },
-      { "title": "On Fire", "src": "/media/audio/03-on-fire.wav", "duration": "2:23" },
-      { "title": "No Face", "src": "/media/audio/04-no-face.wav", "duration": "2:21" },
-      { "title": "Diamond", "src": "/media/audio/05-diamond.wav", "duration": "2:48" },
-      { "title": "Cheese", "src": "/media/audio/06-cheese.wav", "duration": "2:29" },
-      { "title": "Vvs", "src": "/media/audio/07-vvs.wav", "duration": "3:01" },
-      { "title": "Gee Gee", "src": "/media/audio/08-gee-gee.wav", "duration": "3:09" },
-      { "title": "Walk Man", "src": "/media/audio/09-walk-man.wav", "duration": "2:21" },
-      { "title": "Reflection", "src": "/media/audio/10-reflection.wav", "duration": "3:21" },
-      { "title": "Birds", "src": "/media/audio/11-birds.wav", "duration": "3:28" },
-      { "title": "Bonus", "src": "/media/audio/12-bonus.wav", "duration": "2:40" }
-    ]
-  },
-  {
-    "slug": "im-on-my-way",
-    "title": "Im On My Way",
-    "artist": "SKEMATIC",
-    "year": 2026,
-    "type": "single",
-    "kind": "Singolo",
-    "cover": "/media/covers/im-on-my-way.jpg",
-    "description": "Brano inedito di SKEMATIC.",
-    "tracks": [
-      { "title": "Im On My Way", "src": "/media/audio/im-on-my-way.wav", "duration": "3:20" }
-    ]
-  },
-  {
-    "slug": "mirrorless",
-    "title": "Mirrorless",
-    "artist": "SKEMATIC",
-    "year": 2026,
-    "type": "single",
-    "kind": "Singolo",
-    "cover": "/media/covers/mirrorless.jpg",
-    "description": "Brano inedito di SKEMATIC.",
-    "tracks": [
-      { "title": "Mirrorless", "src": "/media/audio/mirrorless.wav", "duration": "3:05" }
+      { "title": "Intro", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/01-intro.wav", "duration": "0:45" },
+      { "title": "A Way Out", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/02-a-way-out.wav", "duration": "2:18" },
+      { "title": "On Fire", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/03-on-fire.wav", "duration": "2:23" },
+      { "title": "No Fear", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/04-no-fear.wav", "duration": "2:21" },
+      { "title": "Diamond", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/05-diamond.wav", "duration": "2:48" },
+      { "title": "Cherry", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/06-Dream.wav", "duration": "2:29" },
+      { "title": "Vibes", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/07-vibes.wav", "duration": "3:01" },
+      { "title": "Death Note", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/08-Death%20Note.wav", "duration": "3:09" },
+      { "title": "Inception", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/09-inception.wav", "duration": "2:21" },
+      { "title": "Ghosts", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/10-Ghosts.wav", "duration": "3:21" },
+      { "title": "Outro", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/11-Outro.wav", "duration": "3:28" }
     ]
   }
 ]
+
