@@ -9,18 +9,103 @@
     "cover": "/media/covers/ghosts.jpg",
     "description": "Il nuovo progetto di SKEMATIC.",
     "tracks": [
-      { "title": "Intro", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/01-intro.wav", "duration": "0:45" },
-      { "title": "A Way Out", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/02-a-way-out.wav", "duration": "2:18" },
-      { "title": "On Fire", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/03-on-fire.wav", "duration": "2:23" },
-      { "title": "No Fear", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/04-no-fear.wav", "duration": "2:21" },
-      { "title": "Diamond", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/05-diamond.wav", "duration": "2:48" },
-      { "title": "Cherry", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/06-Dream.wav", "duration": "2:29" },
-      { "title": "Vibes", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/07-vibes.wav", "duration": "3:01" },
-      { "title": "Death Note", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/08-Death%20Note.wav", "duration": "3:09" },
-      { "title": "Inception", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/09-inception.wav", "duration": "2:21" },
-      { "title": "Ghosts", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/10-Ghosts.wav", "duration": "3:21" },
-      { "title": "Outro", "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/11-Outro.wav", "duration": "3:28" }
+      {
+        "title": "Intro",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/01-intro.wav",
+        "duration": "0:45"
+      },
+      {
+        "title": "A Way Out",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/02-a-way-out.wav",
+        "duration": "2:18"
+      },
+      {
+        "title": "On Fire",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/03-on-fire.wav",
+        "duration": "2:23"
+      },
+      {
+        "title": "No Fear",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/04-no-fear.wav",
+        "duration": "2:21"
+      },
+      {
+        "title": "Diamond",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/05-diamond.wav",
+        "duration": "2:48"
+      },
+      {
+        "title": "Dream",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/06-Dream.wav",
+        "duration": "2:29"
+      },
+      {
+        "title": "Vibes",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/07-vibes.wav",
+        "duration": "3:01"
+      },
+      {
+        "title": "Death Note",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/08-Death%20Note.wav",
+        "duration": "3:09"
+      },
+      {
+        "title": "Inception",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/09-inception.wav",
+        "duration": "2:21"
+      },
+      {
+        "title": "Ghosts",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/10-Ghosts.wav",
+        "duration": "3:21"
+      },
+      {
+        "title": "Outro",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/11-Outro.wav",
+        "duration": "3:28"
+      }
+    ]
+  },
+  {
+    "slug": "radici",
+    "title": "Radici",
+    "artist": "SKEMATIC",
+    "year": 2023,
+    "type": "album",
+    "kind": "Mixtape",
+    "cover": "/media/covers/radici.jpg",
+    "description": "Il mixtape del 2023.",
+    "tracks": [
+      {
+        "title": "Notre Dame",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Notre%20Dame.mp3",
+        "duration": "3:36"
+      },
+      {
+        "title": "Oggi più di ieri",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Oggi%20piu%20di%20ieri%20.mp3",
+        "duration": "2:40"
+      },
+      {
+        "title": "Night Driver",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Night%20Driver.mp3",
+        "duration": "1:52"
+      },
+      {
+        "title": "Soul",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Soul.mp3",
+        "duration": "2:07"
+      },
+      {
+        "title": "Non torni indietro",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Non%20torni%20indietro.mp3",
+        "duration": "1:36"
+      },
+      {
+        "title": "Fumo Denso",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/radici/Skematic%20-%20Fumo%20Denso.mp3",
+        "duration": "2:11"
+      }
     ]
   }
 ]
-
