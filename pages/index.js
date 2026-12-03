@@ -2,6 +2,7 @@ import Link from "next/link";
 import { allReleases, videos, allTracksFlat } from "../lib/data";
 import ReleaseCard from "../components/ReleaseCard";
 import { usePlayer } from "../lib/PlayerContext";
+import ChatBox from "../components/ChatBox";
 
 export default function Home() {
   const releases = allReleases();
@@ -50,6 +51,14 @@ export default function Home() {
         </div>
       </section>
 
+
+      <section className="section">
+        <h2>Chat live</h2>
+        <p className="sub" style={{ maxWidth: 560 }}>
+          Parla con gli altri ascoltatori, in tempo reale.
+        </p>
+        <ChatBox limite={5} altezza={260} />
+      </section>
 
       <section className="section">
         <h2>Sostieni Skematic</h2>
