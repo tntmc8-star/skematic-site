@@ -50,6 +50,20 @@ export default function Home() {
         </div>
       </section>
 
+
+      <section className="section">
+        <h2>Sostieni Skematic</h2>
+        <p className="sub" style={{ maxWidth: 560 }}>
+          Se ti piace la mia musica, puoi sostenermi. Il sostegno serve a produrre
+          nuovi brani e nuovi video.
+        </p>
+        <a className="btn btn-accent" href="https://paypal.biz/GLSOUNDSGOOD" target="_blank" rel="noreferrer">
+          Fai una donazione
+        </a>
+        <p className="meta" style={{ marginTop: 14 }}>
+          Pagamento sicuro tramite PayPal.
+        </p>
+      </section>
     </>
   );
 }
