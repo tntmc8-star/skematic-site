@@ -379,92 +379,206 @@ h2 {
   font-size: 14px;
 }
 
+/* --- layout album --- */
+.albumhead {
+  display: flex;
+  gap: 34px;
+  flex-wrap: wrap;
+  padding-top: 0;
+}
+
+.albuminfo {
+  flex: 1;
+  min-width: 280px;
+}
+
+.albumhead .cover {
+  margin-bottom: 0;
+}
+
+/* --- menu --- */
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.mobilemenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: rgba(9, 10, 14, 0.98);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+}
+
+.mobilemenu a {
+  padding: 15px 24px;
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.mobilemenu a:last-child {
+  border-bottom: none;
+}
+
+.mobilemenu a:active {
+  color: var(--accent);
+}
+
+/* --- player: barra di avanzamento sottile --- */
+.player-bar {
+  height: 3px;
+  background: var(--line);
+}
+
+.player-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s linear;
+}
+
+.player-now .info {
+  min-width: 0;
+}
+
+.player-now .t,
+.player-now .a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 @media (max-width: 820px) {
+  .page {
+    padding: 22px 16px 150px;
+  }
+
   h1 {
-    font-size: 42px;
+    font-size: 40px;
   }
-  .cover {
-    width: 200px;
-    height: 200px;
+
+  h2 {
+    font-size: 22px;
   }
+
+  .hero {
+    min-height: 58vh;
+  }
+
+  .links.desktop {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .albumhead {
+    gap: 20px;
+  }
+
+  .albumhead .cover {
+    width: 190px;
+    height: 190px;
+  }
+
+  .albuminfo {
+    min-width: 0;
+  }
+
   .player-inner {
     grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 10px 16px;
   }
+
+  .player-now img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .player-now .t {
+    font-size: 13px;
+  }
+
+  .player-now .a {
+    font-size: 11px;
+  }
+
+  .player-controls {
+    gap: 6px;
+  }
+
+  .player-controls button {
+    font-size: 17px;
+    padding: 4px 7px;
+  }
+
+  .player-controls button.play {
+    width: 38px;
+    height: 38px;
+  }
+
   .progress {
     display: none;
   }
-  .nav .links {
-    gap: 14px;
-    font-size: 11px;
+
+  .track {
+    grid-template-columns: 30px 1fr auto;
+    gap: 10px;
+    padding: 13px 4px;
   }
-  .page {
-    padding: 26px 16px 170px;
+
+  .track .name {
+    font-size: 15px;
   }
-}
 
-/* --- chat --- */
-.chatbox {
-  max-width: 720px;
-}
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
 
-.chatlist {
-  overflow-y: auto;
-  border: 1px solid var(--line);
-  background: var(--panel);
-  padding: 16px;
-}
+  .card .title {
+    font-size: 15px;
+  }
 
-.chatmsg {
-  margin-bottom: 14px;
-}
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
 
-.chatname {
-  color: var(--accent);
-  font-size: 13px;
-  font-family: Oswald, sans-serif;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
+  .platforms {
+    max-width: 100%;
+  }
 
-.chattime {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.chattext {
-  font-size: 15px;
-  margin-top: 2px;
-  word-break: break-word;
-}
-
-.chatform {
-  display: flex;
-  gap: 10px;
-  margin-top: 12px;
-}
-
-.chatform input {
-  flex: 1;
-  padding: 13px 14px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  color: var(--text);
-  font-size: 15px;
-}
-
-.chatform input:focus {
-  outline: none;
-  border-color: var(--accent);
-}
-
-.chatform button:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-
-@media (max-width: 820px) {
-  .chatform {
-    flex-direction: column;
+  .btn {
+    padding: 11px 20px;
+    font-size: 12px;
   }
 }
 
+@media (max-width: 480px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  .albumhead .cover {
+    width: 160px;
+    height: 160px;
+  }
+
+  .player-now img {
+    width: 36px;
+    height: 36px;
+  }
+}
