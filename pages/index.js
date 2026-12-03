@@ -1,70 +1,55 @@
 import Link from "next/link";
-import { allReleases, platforms } from "../lib/data";
+import { allReleases, videos, allTracksFlat } from "../lib/data";
+import ReleaseCard from "../components/ReleaseCard";
 import { usePlayer } from "../lib/PlayerContext";
 
 export default function Home() {
   const releases = allReleases();
-  const latest = releases[0];
   const { playQueue } = usePlayer();
+  const everything = allTracksFlat();
 
   return (
     <>
       <section className="hero">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="cover" src={latest.cover} alt={latest.title} />
-        <div className="kicker">Nuova uscita</div>
+        <div className="kicker">Sito ufficiale</div>
         <h1>Skematic</h1>
-        <div className="sub">{latest.title} — {latest.year}</div>
-        <div style={{ display: "flex", gap: 14, flexWrap: "wrap", justifyContent: "center" }}>
-          <button
-            className="btn btn-accent"
-            onClick={() =>
-              playQueue(
-                latest.tracks.map((t) => ({
-                  ...t,
-                  cover: latest.cover,
-                  artist: latest.artist,
-                  releaseTitle: latest.title
-                })),
-                0
-              )
-            }
-          >
-            Ascolta ora
+        <div className="sub">Musica, video e community.</div>
+        <div style={{ display: "flex", gap: 14, flexWrap: "wrap", justifyContent: "center", position: "relative" }}>
+          <button className="btn btn-accent" onClick={() => playQueue(everything, 0)}>
+            Ascolta tutto
           </button>
-          <Link href={`/album/${latest.slug}`} className="btn">
-            Vedi il progetto
+          <Link href="/musica" className="btn">
+            Vedi il catalogo
           </Link>
         </div>
       </section>
 
       <section className="section">
-        <h2>Ascolta su</h2>
-        <div className="platforms">
-          {platforms.map((p) => (
-            <a key={p.name} className="platform" href={p.url} target="_blank" rel="noreferrer">
-              <span>{p.name}</span>
-              <span>→</span>
-            </a>
+        <h2>Album e progetti</h2>
+        <div className="grid">
+          {releases.map((r) => (
+            <ReleaseCard key={r.slug} release={r} />
           ))}
         </div>
       </section>
 
       <section className="section">
-        <h2>Ultime uscite</h2>
-        <div className="grid">
-          {releases.map((r) => (
-            <div className="card" key={r.slug}>
-              <Link href={`/album/${r.slug}`}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={r.cover} alt={r.title} />
-              </Link>
-              <div className="title">{r.title}</div>
-              <div className="meta">{r.kind} — {r.year}</div>
+        <h2>Video</h2>
+        <div className="video-grid">
+          {videos.map((v) => (
+            <div key={v.src}>
+              <video
+                controls
+                preload="metadata"
+                style={{ aspectRatio: "16 / 9" }}
+                src={v.src}
+              />
+              <div className="meta" style={{ marginTop: 10 }}>{v.title}</div>
             </div>
           ))}
         </div>
       </section>
+
     </>
   );
 }
