@@ -11,9 +11,9 @@ export default function Player() {
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={current.cover} alt={current.releaseTitle} />
-              <div>
+              <div className="info">
                 <div className="t">{current.title}</div>
-                <div className="a">{current.artist} — {current.releaseTitle}</div>
+                <div className="a">{current.artist}</div>
               </div>
             </>
           ) : (
@@ -41,6 +41,10 @@ export default function Player() {
           />
           <span className="time">{formatTime(duration)}</span>
         </div>
+      </div>
+
+      <div className="player-bar">
+        <div className="player-bar-fill" style={{ width: duration ? `${(time / duration) * 100}%` : "0%" }} />
       </div>
     </div>
   );
