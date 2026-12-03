@@ -401,3 +401,70 @@ h2 {
     padding: 26px 16px 170px;
   }
 }
+
+/* --- chat --- */
+.chatbox {
+  max-width: 720px;
+}
+
+.chatlist {
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 16px;
+}
+
+.chatmsg {
+  margin-bottom: 14px;
+}
+
+.chatname {
+  color: var(--accent);
+  font-size: 13px;
+  font-family: Oswald, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.chattime {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.chattext {
+  font-size: 15px;
+  margin-top: 2px;
+  word-break: break-word;
+}
+
+.chatform {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.chatform input {
+  flex: 1;
+  padding: 13px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.chatform input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.chatform button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+@media (max-width: 820px) {
+  .chatform {
+    flex-direction: column;
+  }
+}
+
