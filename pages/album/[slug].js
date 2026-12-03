@@ -13,14 +13,14 @@ export default function AlbumPage({ release }) {
 
   return (
     <>
-      <section className="section" style={{ paddingTop: 0, display: "flex", gap: 34, flexWrap: "wrap" }}>
+      <section className="albumhead">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="cover" src={release.cover} alt={release.title} style={{ marginBottom: 0 }} />
-        <div style={{ flex: 1, minWidth: 280 }}>
+        <img className="cover" src={release.cover} alt={release.title} />
+        <div className="albuminfo">
           <div className="kicker">{release.kind}</div>
           <h1>{release.title}</h1>
           <p className="sub">{release.artist} — {release.year} — {release.tracks.length} brani</p>
-          <p className="sub" style={{ maxWidth: 520 }}>{release.description}</p>
+          <p className="sub">{release.description}</p>
           <button className="btn btn-accent" onClick={() => playQueue(queue, 0)}>
             Riproduci tutto
           </button>
