@@ -715,3 +715,23 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
+
+/* --- etichetta NUOVO --- */
+.coverwrap {
+  position: relative;
+  display: block;
+}
+
+.badgenuovo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  background: var(--accent);
+  color: #fff;
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  padding: 5px 10px;
+}
