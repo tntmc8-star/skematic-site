@@ -735,3 +735,92 @@ body {
   font-size: 11px;
   padding: 5px 10px;
 }
+
+/* --- chat --- */
+.chatbox {
+  max-width: 760px;
+}
+
+.chatlist {
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-bottom: none;
+  background: var(--panel);
+  padding: 20px 22px;
+}
+
+.chatmsg {
+  margin-bottom: 16px;
+}
+
+.chatname {
+  color: var(--accent);
+  font-size: 13px;
+  font-family: Oswald, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.chattime {
+  color: var(--muted);
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+.chattext {
+  font-size: 15px;
+  margin-top: 3px;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.chatform {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  padding: 12px;
+}
+
+.chatform input {
+  flex: 1;
+  padding: 13px 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 15px;
+  font-family: Roboto, sans-serif;
+}
+
+.chatform input::placeholder {
+  color: var(--muted);
+}
+
+.chatform input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.chatform button {
+  border-left: none;
+  padding: 13px 26px;
+}
+
+.chatform button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+@media (max-width: 820px) {
+  .chatform {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .chatform button {
+    border: 1px solid var(--text);
+    width: 100%;
+  }
+  .chatlist {
+    padding: 16px;
+  }
+}
