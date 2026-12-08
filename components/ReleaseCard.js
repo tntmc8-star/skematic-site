@@ -1,15 +1,13 @@
 import Link from "next/link";
 import { usePlayer } from "../lib/PlayerContext";
-import { eNuovo } from "../lib/data";
 
 export default function ReleaseCard({ release }) {
   const { playQueue } = usePlayer();
-  const nuovo = eNuovo(release);
 
   return (
     <div className="card">
       <Link href={`/album/${release.slug}`} className="coverwrap">
-        {nuovo ? <span className="badgenuovo">Nuovo</span> : null}
+        {release.nuovo ? <span className="badgenuovo">Nuovo</span> : null}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={release.cover} alt={release.title} />
       </Link>
