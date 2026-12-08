@@ -7,7 +7,7 @@ export default function AlbumPage({ release }) {
   const queue = release.tracks.map((t) => ({
     ...t,
     cover: release.cover,
-    artist: release.artist,
+    artist: t.artist || release.artist,
     releaseTitle: release.title
   }));
 
@@ -39,7 +39,11 @@ export default function AlbumPage({ release }) {
                 onClick={() => playQueue(queue, i)}
               >
                 <span className="num">{active && playing ? "▶" : String(i + 1).padStart(2, "0")}</span>
-                <span className="name">{t.title}</span>
+                <span className="name">
+                  {t.title}
+                  {t.feat ? <span className="feat"> {t.feat}</span> : null}
+                  {t.year ? <span className="tyear"> · {t.year}</span> : null}
+                </span>
                 <span className="dur">{t.duration}</span>
               </div>
             );
