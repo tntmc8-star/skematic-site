@@ -30,7 +30,7 @@
         "duration": "2:21"
       },
       {
-        "title": "Diamond",
+        "title": "Diamonds",
         "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/05-diamond.wav",
         "duration": "2:48"
       },
@@ -60,11 +60,14 @@
         "duration": "3:21"
       },
       {
-        "title": "Outro",
+        "title": "Confine",
         "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Ghosts/11-Outro.wav",
         "duration": "3:28"
       }
-    ]
+    ],
+    "bandcamp": "https://skematicofficial.bandcamp.com/album/ghosts",
+    "vendita": true,
+    "download": false
   },
   {
     "slug": "radici",
@@ -106,7 +109,9 @@
         "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/Radici/Skematic%20-%20Fumo%20Denso.mp3",
         "duration": "2:11"
       }
-    ]
+    ],
+    "vendita": false,
+    "download": false
   },
   {
     "slug": "vecchi-nastri-lato-a",
