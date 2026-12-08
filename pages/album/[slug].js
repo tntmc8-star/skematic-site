@@ -24,6 +24,31 @@ export default function AlbumPage({ release }) {
           <button className="btn btn-accent" onClick={() => playQueue(queue, 0)}>
             Riproduci tutto
           </button>
+
+          {release.download && release.bandcamp ? (
+            <div className="shopbox">
+              <div className="shoplabel">Free download</div>
+              <p className="meta" style={{ margin: "6px 0 12px" }}>
+                Questo lato e disponibile in ascolto e download gratuiti.
+                Per scaricare i file non serve alcuna carta di credito.
+              </p>
+              <a className="btn" href={release.bandcamp} target="_blank" rel="noreferrer">
+                Scarica su Bandcamp
+              </a>
+            </div>
+          ) : null}
+
+          {release.vendita && release.bandcamp ? (
+            <div className="shopbox">
+              <div className="shoplabel">In vendita</div>
+              <p className="meta" style={{ margin: "6px 0 12px" }}>
+                Acquista il progetto e sostieni SKEMATIC.
+              </p>
+              <a className="btn btn-accent" href={release.bandcamp} target="_blank" rel="noreferrer">
+                Acquista su Bandcamp
+              </a>
+            </div>
+          ) : null}
         </div>
       </section>
 
