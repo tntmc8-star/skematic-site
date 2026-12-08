@@ -29,7 +29,7 @@ export default function AlbumPage({ release }) {
             <div className="shopbox">
               <div className="shoplabel">Free download</div>
               <p className="meta" style={{ margin: "6px 0 12px" }}>
-                Questo lato e disponibile in ascolto e download gratuiti.
+                Questo lato è disponibile in ascolto e download gratuiti.
                 Per scaricare i file non serve alcuna carta di credito.
               </p>
               <a className="btn" href={release.bandcamp} target="_blank" rel="noreferrer">
