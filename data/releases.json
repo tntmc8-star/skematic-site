@@ -67,7 +67,8 @@
     ],
     "bandcamp": "https://skematicofficial.bandcamp.com/album/ghosts",
     "vendita": true,
-    "download": false
+    "download": false,
+    "prezzo": "7 €"
   },
   {
     "slug": "radici",
@@ -120,7 +121,7 @@
     "type": "archive",
     "kind": "Lato A",
     "cover": "/media/covers/vecchi-nastri-lato-a.png",
-    "description": "Il lato con i beat miei. Le origini di SKEMATIC, dal 2015 al 2018.",
+    "description": "Il lato con le mie produzioni. Brani dal 2015 al 2018.",
     "vendita": true,
     "download": false,
     "tracks": [
@@ -204,7 +205,9 @@
         "year": 2018,
         "duration": "1:57"
       }
-    ]
+    ],
+    "bandcamp": "https://skematicofficial.bandcamp.com/album/vecchi-nastri-lato-a-2",
+    "prezzo": "5 €"
   },
   {
     "slug": "vecchi-nastri-lato-b",
@@ -295,6 +298,7 @@
         "duration": "3:41"
       }
     ],
-    "bandcamp": "https://skematicofficial.bandcamp.com/album/vecchi-nastri-lato-b"
+    "bandcamp": "https://skematicofficial.bandcamp.com/album/vecchi-nastri-lato-b",
+    "prezzo": "Gratis"
   }
 ]
