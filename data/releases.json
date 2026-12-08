@@ -112,7 +112,9 @@
       }
     ],
     "vendita": false,
-    "download": false
+    "download": true,
+    "bandcamp": "https://skematicofficial.bandcamp.com/album/radici",
+    "prezzo": "Gratis"
   },
   {
     "slug": "vecchi-nastri-lato-a",
