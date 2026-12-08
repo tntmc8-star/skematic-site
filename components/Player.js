@@ -1,7 +1,7 @@
 import { usePlayer, formatTime } from "../lib/PlayerContext";
 
 export default function Player() {
-  const { current, playing, time, duration, toggle, next, prev, seek, volume, muto, cambiaVolume, toggleMuto } = usePlayer();
+  const { current, playing, time, duration, toggle, next, prev, seek, volume, muto, cambiaVolume, toggleMuto, shuffle, repeat, toggleShuffle, cicloRepeat } = usePlayer();
 
   return (
     <div className="player">
@@ -22,11 +22,33 @@ export default function Player() {
         </div>
 
         <div className="player-controls">
+          <button
+            className={shuffle ? "attivo" : ""}
+            onClick={toggleShuffle}
+            aria-label="Riproduzione casuale"
+            title="Riproduzione casuale"
+          >
+            ⇄
+          </button>
           <button onClick={prev} aria-label="Brano precedente">⏮</button>
           <button className="play" onClick={toggle} aria-label="Play o pausa">
             {playing ? "❚❚" : "▶"}
           </button>
           <button onClick={next} aria-label="Brano successivo">⏭</button>
+          <button
+            className={repeat !== "off" ? "attivo" : ""}
+            onClick={cicloRepeat}
+            aria-label="Ripetizione"
+            title={
+              repeat === "off"
+                ? "Ripetizione disattivata"
+                : repeat === "all"
+                ? "Ripeti tutto l'album"
+                : "Ripeti questo brano"
+            }
+          >
+            {repeat === "one" ? "🔂" : "🔁"}
+          </button>
         </div>
 
         <div className="progress">
