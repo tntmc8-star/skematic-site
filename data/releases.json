@@ -107,5 +107,188 @@
         "duration": "2:11"
       }
     ]
+  },
+  {
+    "slug": "vecchi-nastri-lato-a",
+    "title": "Vecchi Nastri — Lato A",
+    "artist": "SKEMATIC",
+    "type": "archive",
+    "kind": "Lato A",
+    "cover": "/media/covers/vecchi-nastri-lato-a.png",
+    "description": "Il lato con i beat miei. Le origini di SKEMATIC, dal 2015 al 2018.",
+    "vendita": true,
+    "download": false,
+    "tracks": [
+      {
+        "title": "Anime Invisibili",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/Anime-Invisibil-2015.mp3",
+        "artist": "TNT",
+        "year": 2015,
+        "duration": "3:24"
+      },
+      {
+        "title": "Catastrofe",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/catastrofe.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "2:58",
+        "feat": "feat. Filtro Bonomelli"
+      },
+      {
+        "title": "Guai",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TNT-Guai-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "2:54"
+      },
+      {
+        "title": "La Sinfonia Del Vuoto",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TNT-LA-SINFONIA-DEL-VUOTO-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "2:51"
+      },
+      {
+        "title": "Notte Insonne",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TnT-Notte-Insonne.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "3:07"
+      },
+      {
+        "title": "Sickness Business",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TnT-Sickness-Business-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "2:23"
+      },
+      {
+        "title": "Buio Totale",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TNT-BUIO-TOTALE-2017.mp3",
+        "artist": "TNT",
+        "year": 2017,
+        "duration": "3:04"
+      },
+      {
+        "title": "Nell'Arena",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/NELLARENA.mp3",
+        "artist": "TNT",
+        "year": 2017,
+        "duration": "4:40",
+        "feat": "feat. Filtro Bonomelli e Fratelli Subwoofer"
+      },
+      {
+        "title": "Black Diary",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/BLACK-DIARY.mp3",
+        "artist": "SKEMATIC",
+        "year": 2018,
+        "duration": "3:12",
+        "feat": "feat. Will Kill"
+      },
+      {
+        "title": "Metamorphosis",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/METAMORPHOSIS-2018.mp3",
+        "artist": "SKEMATIC",
+        "year": 2018,
+        "duration": "3:28"
+      },
+      {
+        "title": "Una Giornata Di...",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-a/TNT-UNAGIORNATADI.mp3",
+        "artist": "SKEMATIC",
+        "year": 2018,
+        "duration": "1:57"
+      }
+    ]
+  },
+  {
+    "slug": "vecchi-nastri-lato-b",
+    "title": "Vecchi Nastri — Lato B",
+    "artist": "SKEMATIC",
+    "type": "archive",
+    "kind": "Lato B",
+    "cover": "/media/covers/vecchi-nastri-lato-b.png",
+    "description": "Il lato dell'archivio: brani con beat non miei, disponibili in ascolto e download gratuiti.",
+    "vendita": false,
+    "download": true,
+    "tracks": [
+      {
+        "title": "Fear",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/Fear-2015.mp3",
+        "artist": "TNT",
+        "year": 2015,
+        "duration": "2:14"
+      },
+      {
+        "title": "I Giardini Delle Rose",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/I-Giardini-Delle-Rose-2015.mp3",
+        "artist": "TNT",
+        "year": 2015,
+        "duration": "3:16"
+      },
+      {
+        "title": "Puoi Fare Tutto",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TnT-Puoi-Fare-Tutto-2015.mp3",
+        "artist": "TNT",
+        "year": 2015,
+        "duration": "3:01"
+      },
+      {
+        "title": "Survivor",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TNT-SURVIVOR-2015.mp3",
+        "artist": "TNT",
+        "year": 2015,
+        "duration": "3:21"
+      },
+      {
+        "title": "Il Tuo Nemico",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TNT-IL-TUO-NEMICO-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "2:56"
+      },
+      {
+        "title": "Jason",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TNT-JASON-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "4:01"
+      },
+      {
+        "title": "Scriverò?",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TnT-Scrivero-2016.mp3",
+        "artist": "TNT",
+        "year": 2016,
+        "duration": "3:19"
+      },
+      {
+        "title": "Se Solo",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/TNT-SE-SOLO.-2017.mp3",
+        "artist": "TNT",
+        "year": 2017,
+        "duration": "2:56"
+      },
+      {
+        "title": "Guardare Su",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/guardare-su-2018.mp3",
+        "artist": "SKEMATIC",
+        "year": 2018,
+        "duration": "2:58"
+      },
+      {
+        "title": "Fuori Di Me",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/Fuori-di-me-2019.mp3",
+        "artist": "SKEMATIC",
+        "year": 2019,
+        "duration": "2:33"
+      },
+      {
+        "title": "Resurrection",
+        "src": "https://pub-b66b8ca0ff2149d797dd0d224209b6e7.r2.dev/vecchi-nastri-lato-b/Resurrection-2020.mp3",
+        "artist": "SKEMATIC",
+        "year": 2020,
+        "duration": "3:41"
+      }
+    ]
   }
 ]
