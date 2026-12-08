@@ -5,6 +5,7 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/musica", label: "Musica" },
   { href: "/video", label: "Video" },
+  { href: "/shop", label: "Shop" },
   { href: "/community", label: "Community" },
   { href: "/chi-sono", label: "Chi sono" }
 ];
