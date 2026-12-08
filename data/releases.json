@@ -68,7 +68,9 @@
     "bandcamp": "https://skematicofficial.bandcamp.com/album/ghosts",
     "vendita": true,
     "download": false,
-    "prezzo": "7 €"
+    "prezzo": "7 €",
+    "nuovo": true,
+    "pubblicato": "2026-12-08"
   },
   {
     "slug": "radici",
@@ -114,7 +116,9 @@
     "vendita": false,
     "download": true,
     "bandcamp": "https://skematicofficial.bandcamp.com/album/radici",
-    "prezzo": "Gratis"
+    "prezzo": "Gratis",
+    "nuovo": true,
+    "pubblicato": "2026-12-08"
   },
   {
     "slug": "vecchi-nastri-lato-a",
@@ -209,7 +213,9 @@
       }
     ],
     "bandcamp": "https://skematicofficial.bandcamp.com/album/vecchi-nastri-lato-a-2",
-    "prezzo": "5 €"
+    "prezzo": "5 €",
+    "nuovo": true,
+    "pubblicato": "2026-12-08"
   },
   {
     "slug": "vecchi-nastri-lato-b",
@@ -301,6 +307,8 @@
       }
     ],
     "bandcamp": "https://skematicofficial.bandcamp.com/album/vecchi-nastri-lato-b",
-    "prezzo": "Gratis"
+    "prezzo": "Gratis",
+    "nuovo": true,
+    "pubblicato": "2026-12-08"
   }
 ]
