@@ -1,7 +1,7 @@
 import { usePlayer, formatTime } from "../lib/PlayerContext";
 
 export default function Player() {
-  const { current, playing, time, duration, toggle, next, prev, seek } = usePlayer();
+  const { current, playing, time, duration, toggle, next, prev, seek, volume, muto, cambiaVolume, toggleMuto } = usePlayer();
 
   return (
     <div className="player">
@@ -40,6 +40,25 @@ export default function Player() {
             aria-label="Avanzamento brano"
           />
           <span className="time">{formatTime(duration)}</span>
+
+          <button
+            className="volbtn"
+            onClick={toggleMuto}
+            aria-label={muto ? "Riattiva audio" : "Disattiva audio"}
+            title={muto ? "Riattiva audio" : "Disattiva audio"}
+          >
+            {muto || volume === 0 ? "🔇" : volume < 0.5 ? "🔉" : "🔊"}
+          </button>
+          <input
+            className="volslider"
+            type="range"
+            min="0"
+            max="1"
+            step="0.01"
+            value={muto ? 0 : volume}
+            onChange={(e) => cambiaVolume(Number(e.target.value))}
+            aria-label="Volume"
+          />
         </div>
       </div>
 
