@@ -610,3 +610,20 @@ body {
 .track.active .feat {
   color: var(--accent);
 }
+
+/* --- fascia shop / download --- */
+.shopbox {
+  margin-top: 26px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 18px;
+  max-width: 420px;
+}
+
+.shoplabel {
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 13px;
+  color: var(--accent);
+}
