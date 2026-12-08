@@ -594,3 +594,19 @@ html,
 body {
   overflow-x: hidden;
 }
+
+/* --- featuring e anno nella tracklist --- */
+.track .feat {
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.track .tyear {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.track.active .feat {
+  color: var(--accent);
+}
