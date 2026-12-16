@@ -36,7 +36,17 @@ export default function Home() {
           </div>
 
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="home-hero-foto" src="/media/hero-larga.jpg" alt="SKEMATIC" />
+          <img
+            className="home-hero-foto desktop"
+            src="/media/hero-larga.jpg"
+            alt="SKEMATIC"
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            className="home-hero-foto mobile"
+            src="/media/hero-telefono.jpg"
+            alt="SKEMATIC"
+          />
         </div>
 
         <style jsx>{`
@@ -66,9 +76,12 @@ export default function Home() {
             width: 100%;
             height: clamp(220px, 30vw, 340px);
             object-fit: cover;
-            object-position: center 22%;
+            object-position: center 20%;
             border: 1px solid var(--line);
             display: block;
+          }
+          .home-hero-foto.mobile {
+            display: none;
           }
           @media (max-width: 820px) {
             .home-hero-inner {
@@ -76,7 +89,11 @@ export default function Home() {
               gap: 22px;
               padding: 26px 16px;
             }
-            .home-hero-foto {
+            .home-hero-foto.desktop {
+              display: none;
+            }
+            .home-hero-foto.mobile {
+              display: block;
               height: 230px;
               order: -1;
             }
