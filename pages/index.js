@@ -1,4 +1,3 @@
-import { useState } from "react";
 import Link from "next/link";
 import { allReleases, videos } from "../lib/data";
 import ReleaseCard from "../components/ReleaseCard";
@@ -15,6 +14,9 @@ export default function Home() {
   return (
     <div ref={contenitore}>
       <section className="home-hero">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="home-hero-sfondo" src="/media/hero-larga.jpg" alt="" />
+
         <div className="home-hero-inner">
           <div className="home-hero-testo">
             <div className="kicker">Sito ufficiale</div>
@@ -34,37 +36,52 @@ export default function Home() {
               </p>
             ) : null}
           </div>
-
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            className="home-hero-foto desktop"
-            src="/media/hero-larga.jpg"
-            alt="SKEMATIC"
-          />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            className="home-hero-foto mobile"
-            src="/media/hero-telefono.jpg"
-            alt="SKEMATIC"
-          />
         </div>
 
         <style jsx>{`
           .home-hero {
+            position: relative;
             width: 100%;
-            background:
-              radial-gradient(ellipse at 78% 30%, rgba(139, 60, 255, 0.16), transparent 62%),
-              var(--bg);
+            min-height: clamp(340px, 42vw, 520px);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
             border-bottom: 1px solid var(--line);
+            background: var(--bg);
+          }
+          .home-hero-sfondo {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 72% 28%;
+            opacity: 0.85;
+          }
+          /* velo scuro: leggibile a sinistra, foto visibile a destra */
+          .home-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+              90deg,
+              rgba(7, 8, 11, 0.97) 0%,
+              rgba(7, 8, 11, 0.88) 38%,
+              rgba(7, 8, 11, 0.45) 62%,
+              rgba(7, 8, 11, 0.18) 100%
+            );
+            pointer-events: none;
           }
           .home-hero-inner {
+            position: relative;
+            z-index: 2;
             max-width: 1180px;
+            width: 100%;
             margin: 0 auto;
-            padding: 34px 24px;
-            display: grid;
-            grid-template-columns: 1.15fr 1fr;
-            gap: 34px;
-            align-items: center;
+            padding: 40px 24px;
+          }
+          .home-hero-testo {
+            max-width: 560px;
           }
           .hero-actions {
             display: flex;
@@ -72,36 +89,24 @@ export default function Home() {
             gap: 12px;
             margin-top: 20px;
           }
-          .home-hero-foto {
-            width: 100%;
-            height: clamp(320px, 40vw, 460px);
-            object-fit: cover;
-            object-position: center 25%;
-            border: 1px solid var(--line);
-            display: block;
-          }
-          .home-hero-inner {
-            grid-template-columns: 1fr 1fr;
-          }
-          .home-hero-testo {
-            align-self: center;
-          }
-          .home-hero-foto.mobile {
-            display: none;
-          }
           @media (max-width: 820px) {
+            .home-hero {
+              min-height: 0;
+            }
+            .home-hero-sfondo {
+              object-position: 62% 22%;
+              opacity: 0.6;
+            }
+            .home-hero::after {
+              background: linear-gradient(
+                180deg,
+                rgba(7, 8, 11, 0.75) 0%,
+                rgba(7, 8, 11, 0.92) 55%,
+                rgba(7, 8, 11, 0.98) 100%
+              );
+            }
             .home-hero-inner {
-              grid-template-columns: 1fr;
-              gap: 22px;
-              padding: 26px 16px;
-            }
-            .home-hero-foto.desktop {
-              display: none;
-            }
-            .home-hero-foto.mobile {
-              display: block;
-              height: 260px;
-              order: -1;
+              padding: 64px 16px 30px;
             }
           }
         `}</style>
