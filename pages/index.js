@@ -46,8 +46,24 @@ export default function Home() {
             display: flex;
             align-items: center;
             overflow: hidden;
-            border-bottom: 1px solid var(--line);
             background: var(--bg);
+          }
+          /* dissolvenza verso il fondo pagina, al posto della linea netta */
+          .home-hero::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -1px;
+            height: 130px;
+            z-index: 3;
+            background: linear-gradient(
+              180deg,
+              rgba(7, 8, 11, 0) 0%,
+              rgba(7, 8, 11, 0.7) 55%,
+              var(--bg) 100%
+            );
+            pointer-events: none;
           }
           .home-hero-sfondo {
             position: absolute;
