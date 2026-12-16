@@ -36,7 +36,7 @@ export default function Home() {
           </div>
 
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="home-hero-foto" src="/media/hero.jpg" alt="SKEMATIC" />
+          <img className="home-hero-foto" src="/media/hero-larga.jpg" alt="SKEMATIC" />
         </div>
 
         <style jsx>{`
