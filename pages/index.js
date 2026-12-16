@@ -74,11 +74,17 @@ export default function Home() {
           }
           .home-hero-foto {
             width: 100%;
-            height: clamp(220px, 30vw, 340px);
+            height: clamp(320px, 40vw, 460px);
             object-fit: cover;
-            object-position: center 20%;
+            object-position: center 25%;
             border: 1px solid var(--line);
             display: block;
+          }
+          .home-hero-inner {
+            grid-template-columns: 1fr 1fr;
+          }
+          .home-hero-testo {
+            align-self: center;
           }
           .home-hero-foto.mobile {
             display: none;
@@ -94,7 +100,7 @@ export default function Home() {
             }
             .home-hero-foto.mobile {
               display: block;
-              height: 230px;
+              height: 260px;
               order: -1;
             }
           }
