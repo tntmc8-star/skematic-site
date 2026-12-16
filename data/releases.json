@@ -69,7 +69,6 @@
     "vendita": true,
     "download": false,
     "prezzo": "7 €",
-    "nuovo": true,
     "pubblicato": "2026-12-08"
   },
   {
@@ -117,7 +116,6 @@
     "download": true,
     "bandcamp": "https://skematicofficial.bandcamp.com/album/radici",
     "prezzo": "Gratis",
-    "nuovo": true,
     "pubblicato": "2026-12-08"
   },
   {
