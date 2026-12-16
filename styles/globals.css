@@ -824,3 +824,26 @@ body {
     padding: 16px;
   }
 }
+
+/* Aggiungere in fondo a styles/globals.css */
+@keyframes skematic-hero-glow {
+  from { transform: scale(1.02); opacity: .65; }
+  to { transform: scale(1.14); opacity: 1; }
+}
+
+@keyframes skematic-hero-enter {
+  from { opacity: .35; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero { overflow: hidden; }
+  .hero::before {
+    animation: skematic-hero-glow 7s ease-in-out infinite alternate;
+  }
+  .hero > h1,
+  .hero > .sub {
+    animation: skematic-hero-enter 550ms ease-out both;
+  }
+  .hero > .sub { animation-delay: 100ms; }
+}
