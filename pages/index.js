@@ -2,13 +2,15 @@ import Link from "next/link";
 import { allReleases, videos } from "../lib/data";
 import ReleaseCard from "../components/ReleaseCard";
 import ChatBox from "../components/ChatBox";
+import useReveal from "../lib/useReveal";
 
 export default function Home() {
   const releases = allReleases();
   const featured = releases.find((release) => release.slug === "vecchi-nastri-lato-b");
+  const contenitore = useReveal();
 
   return (
-    <>
+    <div ref={contenitore}>
       <section className="home-hero">
         <div className="home-hero-inner">
           <div>
@@ -40,8 +42,7 @@ export default function Home() {
         `}</style>
       </section>
 
-      <section className="section">
-        <h2>Album e progetti</h2>
+      <section className="section" data-reveal>
         <div className="grid">
           {releases.map((r) => (
             <ReleaseCard key={r.slug} release={r} />
@@ -49,8 +50,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section">
-        <h2>Video</h2>
+      <section className="section" data-reveal>
         <div className="video-grid">
           {videos.map((v) => (
             <div key={v.src}>
@@ -67,16 +67,14 @@ export default function Home() {
       </section>
 
 
-      <section className="section">
-        <h2>Chat live</h2>
+      <section className="section" data-reveal>
         <p className="sub" style={{ maxWidth: 560 }}>
           Parla con gli altri ascoltatori, in tempo reale.
         </p>
         <ChatBox limite={5} altezza={260} />
       </section>
 
-      <section className="section">
-        <h2>Sostieni Skematic</h2>
+      <section className="section" data-reveal>
         <p className="sub" style={{ maxWidth: 560 }}>
           Se ti piace la mia musica, puoi sostenermi. Il sostegno serve a produrre
           nuovi brani e nuovi video.
@@ -88,6 +86,6 @@ export default function Home() {
           Pagamento sicuro tramite PayPal.
         </p>
       </section>
-    </>
+    </div>
   );
 }
