@@ -891,4 +891,8 @@ body {
   background: var(--accent);
   color: #fff;
 }
+.page {
+  max-width: 1440px;
+}
+
 
